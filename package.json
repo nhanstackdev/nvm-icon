@@ -1,0 +1,33 @@
+{
+  "name": "nvn-icon",
+  "version": "1.0.5",
+  "description": "Icon library for React - Copy paste from Figma",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "node build-icons.js",
+    "watch": "nodemon --watch icons.json --exec npm run build",
+    "publish:icons": "npm run build && npm version patch && npm publish"
+  },
+  "keywords": [
+    "icon",
+    "react",
+    "svg",
+    "figma"
+  ],
+  "author": "nhannv <nhanstack.dev@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "xml2js": "^0.6.2"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "path": "^0.12.7"
+  }
+}
